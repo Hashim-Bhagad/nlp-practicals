@@ -1,0 +1,14 @@
+# Kernel "Python (NLP practicals)" - all notebooks except Exp 7
+ipykernel
+jupyterlab
+nltk
+scikit-learn
+pandas
+matplotlib
+gensim
+transformers
+sentencepiece
+sacremoses
+spacy
+flair
+svgling

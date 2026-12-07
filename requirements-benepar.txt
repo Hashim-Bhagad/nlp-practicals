@@ -1,0 +1,7 @@
+# Kernel "Python (NLP Exp 7 benepar)" - Benepar needs an older transformers
+ipykernel
+benepar
+transformers<4.40.0
+spacy
+nltk
+svgling
